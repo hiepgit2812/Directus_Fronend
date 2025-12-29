@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///D:/directus/directus-nestjs/app/page.js"],"sourcesContent":["export default async function Home() {\n  const res = await fetch(\n    `${process.env.NEXT_PUBLIC_DIRECTUS_URL}/items/hero?limit=1`,\n    { cache: \"no-store\" }\n  );\n\n  const json = await res.json();\n\n  return (\n    <main>\n      <pre>{JSON.stringify(json.data, null, 2)}</pre>\n    </main>\n  );\n}"],"names":[],"mappings":";;;;;;AAAe,eAAe;IAC5B,MAAM,MAAM,MAAM,MAChB,GAAG,QAAQ,GAAG,CAAC,wBAAwB,CAAC,mBAAmB,CAAC,EAC5D;QAAE,OAAO;IAAW;IAGtB,MAAM,OAAO,MAAM,IAAI,IAAI;IAE3B,qBACE,8OAAC;kBACC,cAAA,8OAAC;sBAAK,KAAK,SAAS,CAAC,KAAK,IAAI,EAAE,MAAM;;;;;;;;;;;AAG5C"}}]
+}

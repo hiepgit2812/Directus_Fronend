@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///D:/directus/directus-nestjs/app/components/HeroSection.js"],"sourcesContent":["\"use client\";\r\nimport Image from \"next/image\";\r\n\r\nexport default function HeroSection({ tagline, headline, description, image }) {\r\n  return (\r\n    <section className=\"hero-section\">\r\n      <div>\r\n        {image && (\r\n          <Image\r\n            src={`${process.env.NEXT_PUBLIC_DIRECTUS_URL}assets/${image.id}`}\r\n            width={800}\r\n            height={600}\r\n            alt={image.filename_download}\r\n          />\r\n        )}\r\n        <div>\r\n          <p>{tagline}</p>\r\n          <h1>{headline}</h1>\r\n          <p>{description}</p>\r\n        </div>\r\n      </div>\r\n    </section>\r\n  );\r\n}\r\n"],"names":[],"mappings":";;;;AASoB;;AARpB;AADA;;;AAGe,SAAS,YAAY,EAAE,OAAO,EAAE,QAAQ,EAAE,WAAW,EAAE,KAAK,EAAE;IAC3E,qBACE,6LAAC;QAAQ,WAAU;kBACjB,cAAA,6LAAC;;gBACE,uBACC,6LAAC,2IAAK;oBACJ,KAAK,GAAG,2KAAO,CAAC,GAAG,CAAC,wBAAwB,CAAC,OAAO,EAAE,MAAM,EAAE,EAAE;oBAChE,OAAO;oBACP,QAAQ;oBACR,KAAK,MAAM,iBAAiB;;;;;;8BAGhC,6LAAC;;sCACC,6LAAC;sCAAG;;;;;;sCACJ,6LAAC;sCAAI;;;;;;sCACL,6LAAC;sCAAG;;;;;;;;;;;;;;;;;;;;;;;AAKd;KApBwB"}}]
+}
